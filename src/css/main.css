@@ -1,1 +1,41 @@
 /* Your CSS here. */
+
+body {
+    background-color: white;
+}
+.outer {
+    background-color: grey;   /* Card color */
+    color: white;                /* Text color */
+    width: 300px;
+  
+    /* Box model */
+    margin: 10px auto;           /* Space outside the card */
+    padding: 20px;       
+    max-width: 300px;         /* Space inside the card */
+}
+.container {
+    display: flex;
+    justify-content: center; /* centers horizontally */
+    align-items: center;
+}
+
+img {
+    display: flex;
+    justify-content: center;
+    width: 150px;
+    height: 150px;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+}
+
+h3 {
+    display: flex;
+    justify-content: center;
+}
+
+a {
+    display: flex;
+  justify-content: center;
+}
